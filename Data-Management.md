@@ -26,7 +26,17 @@ Miscellaneous things such as data storage formats.
 ```md
 ulong # ID of the channel where Mini TWOWs are enabled
 int # Mini TWOW status
+int # Current Mini TWOW round
 ```
+
+#### Mini TWOW Statuses
+- 0: no game
+- 1: game started, waiting for players
+- 2: game started, waiting for prompt
+- 3: prompt submitted, waiting for players to submit entries
+- 4: players submitted, waiting for voting
+- 5: quick intermission to display results, go back to 2, increase round number
+- 100: failed to parse line from data file which means `+prepare` needs to be run again
 
 ### Voting format
 *This info hasn't been decided on yet and will likely change in the future.*  
